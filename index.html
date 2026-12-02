@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="ja" data-publication-ready="true">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Futari DesignのTestFlight外部テスト向けプライバシーポリシー。運営窓口と問い合わせ先を記載。">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>プライバシーポリシー| Futari Design</title>
+  <style>
+    :root { color-scheme: light; --ink:#203c35; --muted:#52635e; --line:#d5e3dd; --paper:#fff; --ground:#f3f7f4; --accent:#235c49; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--ground); color:var(--ink); font-family:system-ui,-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic",sans-serif; line-height:1.85; overflow-wrap:anywhere; }
+    main { width:min(100% - 32px,860px); margin:40px auto; padding:clamp(22px,5vw,52px); border:1px solid var(--line); border-radius:20px; background:var(--paper); }
+    header { padding-bottom:22px; border-bottom:1px solid var(--line); }
+    .brand { margin:0; font-size:.88rem; font-weight:700; letter-spacing:.05em; color:var(--accent); }
+    h1 { margin:8px 0 12px; font-size:clamp(1.55rem,4.5vw,2.15rem); line-height:1.45; }
+    h2 { margin:36px 0 12px; font-size:1.18rem; line-height:1.65; }
+    h3 { margin:22px 0 8px; font-size:1rem; }
+    p { margin:10px 0; }
+    ul { padding-left:1.35em; }
+    li + li { margin-top:6px; }
+    .meta, footer { color:var(--muted); font-size:.9rem; }
+    .draft { margin:0 0 28px; padding:16px 18px; background:#fff5df; border:1px solid #a37421; border-radius:12px; color:#654912; }
+    .draft strong { display:block; margin-bottom:4px; }
+    .notice { padding:14px 18px; background:#eef5f1; border-left:4px solid var(--accent); }
+    dt { margin-top:12px; font-weight:700; }
+    dd { margin:4px 0 14px; }
+    a { color:var(--accent); text-underline-offset:.2em; }
+    a:focus-visible { outline:3px solid #6b9b85; outline-offset:4px; }
+    footer { margin-top:36px; padding-top:20px; border-top:1px solid var(--line); }
+    @media (max-width:480px) { main { width:100%; margin:0; border:0; border-radius:0; } }
+    @media print { body { background:#fff; } main { width:100%; margin:0; padding:0; border:0; } h2,h3 { break-after:avoid; } }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="brand">Futari Design（Staging／TestFlight外部テスト用）</p>
+    <h1>プライバシーポリシー</h1>
+    <p>この試験版のアプリで扱う情報を、端末内で保存する情報と、認証・共有等のためにクラウドへ送信する情報に分けて説明します。本文はアプリに同梱されているため、ログイン前や通信できないときも読めます。</p>
+    <p class="meta" data-effective-date="2026-12-03">運営窓口：<strong>Futari Design運営事務局（個人運営）</strong><br>問い合わせ先：<a href="mailto:app.futaridesign@gmail.com">app.futaridesign@gmail.com</a><br>適用日：<strong>2026/12/03</strong></p>
+  </header>
+  <section aria-labelledby="account">
+    <h2 id="account">1. アカウントと利用目的</h2>
+    <p>メールアドレス、ログイン用パスワード、Firebase Authenticationが発行する利用者ID、メール確認の状態、表示名を、アカウント作成・ログイン・本人確認・パスワード再設定・不正利用防止のために取り扱います。認証にはFirebase Authenticationを利用します。</p>
+    <p>口座やカードの名称・種類・残高、取引の金額・日付・カテゴリ・メモ、予算・目標・定期記録、プロフィール、利用設定を、記録・集計・履歴・分析・通知・書き出しのために取り扱います。利用者が入力・取り込み・選択した情報が対象です。</p>
+    <p>給与明細、源泉徴収票、寄附関連書類などの税務記録・添付、プロフィール写真、CSVや画像も対象です。他人の情報や機微な情報は、機能の利用に必要な範囲に限って入力してください。</p>
+    <p>ここに挙げた情報は、アプリが機能のために扱う情報の種類です。個人の家計明細や税務添付をすべて運営者やFirebaseへ送信するという意味ではありません。端末内で扱う情報と、認証・共有等のために送信する情報を以下で区別します。</p>
+  </section>
+  <section aria-labelledby="local">
+    <h2 id="local">2. 端末内の保存と書き出し</h2>
+    <p>個人の家計簿・設定・プロフィール写真・税務記録や添付は、現在の試験版では主にログイン本人ごとの端末内に保存します。表示名はFirebase Authenticationのプロフィールにも保存されます。現在、プロフィール写真を共有相手へ自動同期する機能は停止しています。</p>
+    <p>通常の帳簿や設定は端末内にJSON等で保存します。すべての端末内記録を本アプリ独自の暗号化で保存しているわけではありません。iOSの端末ロックやファイル保護と、アプリの画面ロックは、それぞれ異なる保護です。</p>
+    <p>手動のパスワード付きバックアップは暗号化ファイルとして、利用者が選んだ保存先へ書き出します。CSV・画像・書類の通常の書き出しは、この暗号化バックアップとは異なります。書き出したファイルには金融・税務情報が含まれる場合があります。</p>
+    <p>保存先サービス、共有先、iOSのバックアップはそれぞれの設定に従います。税務添付には通常のOSバックアップから除外するものがあり、アプリ削除・故障・機種変更で原本の復元を保証しません。現在、通常の完全復元と自動クラウド保存は停止しており、ログインだけで端末内の全記録が復元されるものではありません。</p>
+  </section>
+  <section aria-labelledby="sharing">
+    <h2 id="sharing">3. クラウド処理と共有範囲</h2>
+    <p>ログイン・メール確認・Plus資格確認・共有機能ではクラウドを使用します。世帯、メンバー、権限、招待、共有口座、共有取引の金額・日付・カテゴリ・メモ・口座ID等、共有目標などは、権限と機能の提供状況に従いFirestoreやCloud Functions等で処理・保存されます。</p>
+    <p>共有対象の情報は、同じ世帯の権限を持つ参加者が閲覧できます。許可された試験用の世帯では、既存の共有取引の登録・編集・取消も行われる場合があります。試験版全体が閲覧専用という意味ではありません。新しく準備中の共有金融機能は停止したままです。</p>
+    <p>個人資産の集計共有を有効にした場合は、資産残高・カード未払いなどの集計値も共有対象です。世帯への参加だけで個人口座の明細や税務添付がすべて相手へ公開される仕組みではありません。共有取引のメモには、共有してよい内容だけを入力してください。</p>
+    <p>共有停止・ログアウト・アプリ削除で、共有相手が保存・書き出し・撮影した情報まで自動的に回収されるものではありません。</p>
+  </section>
+  <section aria-labelledby="technical">
+    <h2 id="technical">4. 安全性の確認と技術情報</h2>
+    <p>認証・通信に伴うIPアドレス、利用者やアプリの識別子、アプリ・OS等の技術情報、サービスの診断情報を、安全な接続、不正利用防止、障害調査のために取り扱います。FirebaseのSDKやクラウドサービスでも、サービス提供に必要な識別子・診断情報等が処理されます。</p>
+    <p>アプリの正当性を確認するFirebase App CheckとApple App Attestを使用します。この確認では、アプリ・端末の検証情報や検証用トークン等がAppleやFirebaseで処理されます。</p>
+    <p>認証、アクセス権限、暗号化された通信、iOSのKeychainやファイル保護等を使用します。手動バックアップにはパスワードを用いた暗号化を使用しますが、すべての端末内記録・共有文書を利用者同士だけが復号できる方式で暗号化しているという意味ではありません。</p>
+  </section>
+  <section aria-labelledby="permissions">
+    <h2 id="permissions">5. 端末の機能と利用者の選択</h2>
+    <p>写真・カメラ・ファイルは、プロフィール写真の選択や書類の撮影・取り込みなど、利用者が選んだ機能に使います。画像の文字読み取りは端末内のApple Visionで処理します。</p>
+    <p>通知を許可すると、端末内のリマインダー等を表示します。現在の通知は端末内通知です。</p>
+    <p>Face ID・Touch ID・端末パスコードによるiOS標準の本人認証を使用します。本アプリが顔・指紋の生体情報や端末パスコードを取得するものではありません。各権限は端末の「設定」から変更できます。許可しない場合は、その権限を必要とする機能が使えないことがあります。</p>
+  </section>
+  <section aria-labelledby="providers">
+    <h2 id="providers">6. サービス提供者と国外での処理</h2>
+    <p>認証・データ保存・サーバー処理・アプリの正当性確認には、GoogleのFirebaseおよびGoogle Cloud、Appleのサービスを利用します。これらの提供者が、サービス提供に必要な情報を処理します。</p>
+    <p>外部サービスへの委託や連携では、利用目的・取扱情報・保存条件と安全管理の説明を確認し、本方針と同等の情報保護および必要な委託先の監督を確保する方針です。各提供者の条件に従って利用しますが、すべての提供者の対策を運営者が個別に監査したという意味ではありません。</p>
+    <p>Firebase Authenticationは米国で処理され、その他のサービスについても日本国外で処理される場合があります。すべての情報が日本国内だけで保存・処理されるという保証はありません。提供者の情報の取り扱いは、この画面下部の各社の説明でも確認できます。</p>
+    <p>Web版はPrivacy専用のGitHub Pagesで提供します。そのページを開くと、GitHubがセキュリティ等の目的で閲覧者のIPアドレス等を処理します。公開ページに家計簿やログイン情報を送るフォームは設けません。</p>
+  </section>
+  <section aria-labelledby="retention">
+    <h2 id="retention">7. 保存・訂正・削除</h2>
+    <p>端末内の記録は、利用者の編集・削除等と各機能の仕組みに従い保持します。一部の削除は復元のための削除済み状態として保存し、過去の会計履歴や二重処理の防止のための記録・識別子が残る場合があります。</p>
+    <p>ログアウト、共有停止、端末内データの初期化、アプリの削除は、Firebaseのログイン用アカウントや共有クラウドデータ全体を削除する操作ではありません。アカウント削除の案内は、「設定」から「データの初期化・退会」、「ログイン用アカウントの削除・退会」の順に開くと確認できます。削除要求の受付と実際のクラウド削除の完了は別です。</p>
+    <p>一般Betaの削除手続きでは、退会する本人の認証アカウント・個人家計・口座・履歴・設定・資格・端末登録等を対象とし、共有家計への所属と操作権限を失効させます。残る共有相手の認証アカウントや個人家計・口座・履歴は変更せず、共有家計を一括削除しません。</p>
+    <p>共有家計の金額・日付・カテゴリ・元取引IDと会計上必要な履歴を維持しながら、退会するご本人の名前やメールアドレスなどの識別情報を除去します。共有メモは、運営者が確認したご本人の情報を含む箇所を除去し、残る共有相手の情報と会計上必要な記録を保護します。過去の共有範囲を確認できない場合は、その範囲をお知らせし、安全に確認できるまで処理を保留します。残る相手へ新しい管理・金融権限を自動付与しません。識別情報の除去を、法律上の匿名加工情報としての適合保証や、すべての再識別が不可能という保証にはしません。</p>
+    <p>「ログイン用アカウントの削除・退会」画面で、端末での本人確認と現在のパスワードによる再認証を行い、削除を申請できます。運営者本人が受付を日次で確認し、対象範囲を確認して手動で処理します。アプリからサーバー側の処理状況を確認できます。</p>
+    <p>サーバーでの削除と、端末内に残る情報の整理は別の手続きです。ほかのアカウントの記録がある場合や、共用キャッシュの所有者を確認できない場合は、端末の整理を保留します。未処理の範囲は、完了済みの範囲と分けてお知らせします。端末の整理が保留された場合は、申請に使った端末で同じ手続きの状態を確認してください。整理を再開できない場合は、下記のお問い合わせ先にご連絡ください。保持期間はデータの種類や保存先によって異なります。利用者が入力した共有内容、共有相手の記録、過去履歴、処理結果の確認用記録、ログ・バックアップについて、対応できる削除範囲と状況を手続きの案内時にお知らせします。保存日数や即時完全消去を保証するものではありません。</p>
+    <p>Firebaseの公開説明では、Authenticationのログに記録されるIPアドレスは数週間、その他の認証情報は利用者削除の開始後にライブ環境とバックアップから最長180日以内に除去するとされています。これはFutari Designが帳簿を180日保存する方針や、削除直後に提供者の全コピーが物理消去される保証ではありません。</p>
+    <p>Firebase App Checkの公開説明では、検証用の材料はApp Check自身では保持せず、送付先の検証提供者の条件に従います。トークンの有効期限は最大7日、再送防止機能に使用したトークンは最大30日保持されます。本アプリの削除ジョブ・監査・ログの保存期間とは異なり、実プロジェクトの設定を確認済みという意味ではありません。</p>
+    <p>本人確認後の受付から原則30日以内の処理を目標とします。遅れが見込まれる場合は、処理状況と今後の見通しをメールでお知らせします。完了時も、確認できた処理範囲をメールでお知らせします。</p>
+    <p>Staging環境で確認した技術ログの保持設定は通常ログ30日、Google Cloudが管理する必須監査ログ400日です。対象となる情報や目的はログの種類により異なり、アプリの帳簿や削除処理の記録をすべて同じ期間保存する方針ではありません。監査ログの設定は、金融記録を一律に法令で保持するという説明の根拠にはしません。</p>
+    <p>確認時点のStagingデータベースの版履歴は1時間で、定期バックアップの予定はありませんでした。過去の手動バックアップや外部コピーがないこと、削除直後に提供者の全コピーが物理消去されることの保証ではありません。本人の管理下にあるデータと、提供者・保存先の処理を区別して案内します。</p>
+    <p>利用者が書き出したバックアップや共有したファイルは、利用者自身でも保存先・共有先を確認してください。アプリの操作で、保存先や共有相手が保持するすべてのコピーを削除することはできません。</p>
+  </section>
+  <section aria-labelledby="beta">
+    <h2 id="beta">8. Plus資格と試験版のフィードバック</h2>
+    <p>現在のStaging版は開発・実機テスト専用です。専用の試験アカウントと架空の家計情報を使用し、実生活の家計簿として利用しないでください。実生活の家計簿としての利用は、安全性の確認後に案内する実利用用のアプリで開始してください。</p>
+    <p>Plusの利用可否は、ログイン本人・世帯・サーバーで確認した資格に基づきます。試験用の資格の確認には利用者ID、世帯、資格と有効期間等を取り扱います。現在のStaging試験版では、アプリ内購入・有料契約・無料体験の開始は停止しています。</p>
+    <p>Plus資格が失効した場合は、共有家計の閲覧・書き込みを停止し、共有データは保持します。再加入後は同じ共有家計から再開します。必要な情報の開示や削除の手続きは、Plus資格がないことだけを理由に制限しません。</p>
+    <p>TestFlightを通じたコメント、スクリーンショット、クラッシュ情報等は、Appleの仕組みを通じて運営者に提供される場合があります。問い合わせやフィードバックは回答と不具合調査に使用するためのものです。パスワード、認証トークン、秘密鍵、不要な金融明細や税務書類を含めないでください。</p>
+  </section>
+  <section aria-labelledby="contact">
+    <h2 id="contact">9. 運営者・問い合わせ先・変更</h2>
+    <p>アプリ名はFutari Designです。運営窓口はFutari Design運営事務局（個人運営）です。利用者に公開するプライバシー問い合わせ先はapp.futaridesign@gmail.comです。</p>
+    <p>情報の取り扱い、確認・訂正・利用停止・削除に関する相談は、この問い合わせ先へご連絡ください。本人確認に必要な情報は個別に案内します。パスワード、認証トークン、秘密鍵、不要な金融明細や税務書類を送らないでください。メールの送信だけでは、アプリ内のアカウント削除申請の受付・完了とは扱いません。</p>
+    <p>保有個人データを取り扱う事業者の正式な氏名・住所をお知りになりたい場合は、記載の問い合わせ先へご連絡ください。法令上の条件を満たしたうえで、ご本人からのお求めに応じて遅滞なく開示します。</p>
+    <p>適用日は本ポリシーをWebで公開する日です。機能や情報の取り扱いを変更するときは、アプリ内とWeb版で変更内容をご案内します。</p>
+  </section>
+  <section aria-labelledby="references">
+    <h2 id="references">サービス提供者の説明</h2>
+    <p><a href="https://firebase.google.com/support/privacy">Firebaseのプライバシーとセキュリティ</a>、<a href="https://www.apple.com/legal/privacy/">Appleのプライバシーポリシー</a>、<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHubのプライバシーに関する説明</a>。</p>
+    <p>外部サイトを開く場合は通信を行い、各サイトの情報の取り扱いが適用されます。</p>
+  </section>
+  <dl>
+    <dt>運営窓口</dt><dd>Futari Design運営事務局（個人運営）</dd>
+    <dt>プライバシーに関する問い合わせ先</dt><dd><a href="mailto:app.futaridesign@gmail.com">app.futaridesign@gmail.com</a></dd>
+    <dt>適用日</dt><dd>2026/12/03</dd>
+  </dl>
+  <footer>対象：Futari DesignのTestFlight外部テスト。ご質問は上記の問い合わせ先へご連絡ください。問い合わせメールの作成だけでアカウント削除が完了するものではありません。</footer>
+</main>
+</body>
+</html>
